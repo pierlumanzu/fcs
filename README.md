@@ -4,8 +4,6 @@
 
 <h1 align="center">Feasible Curve Search</h1>
 
-<p align="center"><strong>A heavy-ball-type curve search method for smooth convexly constrained optimization</strong></p>
-
 <p align="center">
   <a href="https://www.python.org/downloads/release/python-3130/"><img src="https://img.shields.io/badge/Python-%E2%89%A5%203.13-3776AB?logo=python&logoColor=white" alt="Python 3.13 or newer"></a>
   <a href="https://opensource.org/licenses/Apache-2.0"><img src="https://img.shields.io/badge/License-Apache%202.0-orange.svg" alt="Apache 2.0 license"></a>
