@@ -1,0 +1,30 @@
+SEEDS = list(range(5))
+
+PROBLEMS = ['BDEXP', 'EXPLIN', 'EXPLIN2', 'EXPQUAD', 'MCCORMCK',
+            'PROBPENL', 'QRTQUAD', 'S368', 'HADAMALS', 'CHEBYQAD',
+            'HS110', 'LINVERSE', 'NONSCOMP', 'QR3DLS', 'SCOND1LS',
+            'DECONVB', 'BIGGSB1', 'BQPGABIM', 'BQPGASIM', 'BQPGAUSS',
+            'CHENHARK', 'CVXBQP1', 'HARKERP2', 'JNLBRNG1', 'JNLBRNG2',
+            'JNLBRNGA', 'JNLBRNGB', 'NCVXBQP1', 'NCVXBQP2', 'NCVXBQP3',
+            'NOBNDTOR', 'OBSTCLAE', 'OBSTCLAL', 'OBSTCLBL', 'OBSTCLBM',
+            'OBSTCLBU', 'PENTDI', 'TORSION1', 'TORSION2', 'TORSION3',
+            'TORSION4', 'TORSION5', 'TORSION6', 'TORSIONA', 'TORSIONB',
+            'TORSIONC', 'TORSIOND', 'TORSIONE', 'TORSIONF', 'ODNAMUR']
+
+LR_PROBLEMS = ['a1a', 'a9a', 'gisette', 'madelon', 'mushrooms',
+               'phishing', 'sonar', 'splice', 'w1a', 'w8a']
+
+LR_CONSTRAINTS = ["L1", "Ell", "Com"]
+
+CUTEST_CONSTRAINTS = ["Box"]
+
+COMPLEX_HALFSPACES_PER_DIM = 1
+COMPLEX_MAX_HALFSPACES = 50
+COMPLEX_CONSTRAINT_SEED = 16007
+
+MAX_ITERS = {'Box': 100000, 'L1': 50000, 'Ell': 50000, 'Com': 50000}
+GRAD_TOL = 1e-5
+
+PARALLEL = False
+
+LOG_FILE_NAME = "results_log"
